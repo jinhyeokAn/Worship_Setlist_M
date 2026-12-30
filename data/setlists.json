@@ -103,6 +103,46 @@
     ]
   },
   {
+    "id": "2026-12-06",
+    "title": "12월 6일 콘티",
+    "date": "2026-12-06",
+    "songs": [
+      { "title": "예수 나의 첫사랑 되시네", "url": "https://youtu.be/V0RNjPbgOhA" },
+      { "title": "밝은 빛이 가득해", "url": "https://youtu.be/r5TZ5XeXIbc" },
+      { "title": "화해, 화제", "url": "https://youtu.be/vQcznSWiVmY" }
+    ]
+  },
+  {
+    "id": "2026-12-13",
+    "title": "12월 13일 콘티",
+    "date": "2026-12-13",
+    "songs": [
+      { "title": "오라 우리가", "url": "https://youtu.be/lGMV8YOESLA" },
+      { "title": "당신의 날에", "url": "https://youtu.be/J5Mh2nEC5C0" },
+      { "title": "화해, 화제", "url": "https://youtu.be/vQcznSWiVmY" }
+    ]
+  },
+  {
+    "id": "2026-12-20",
+    "title": "12월 20일 콘티",
+    "date": "2026-12-20",
+    "songs": [
+      { "title": "세상의 교회가 되어", "url": "https://youtu.be/57Os82DRxos" },
+      { "title": "더는 슬픔 없네", "url": "https://youtu.be/Qt-wZvOVg68" },
+      { "title": "화해, 화제", "url": "https://youtu.be/vQcznSWiVmY" }
+    ]
+  },
+  {
+    "id": "2026-12-27",
+    "title": "12월 27일 콘티",
+    "date": "2026-12-27",
+    "songs": [
+      { "title": "천사 찬송하기를", "url": "https://youtu.be/L76mclBZiFA" },
+      { "title": "사랑의 계절은 (G)", "url": "https://youtu.be/2wR4g_C1KsA" },
+      { "title": "화해, 화제", "url": "https://youtu.be/vQcznSWiVmY" }
+    ]
+  },
+  {
     "id": "2027-01-03",
     "title": "1월 3일 콘티",
     "date": "2027-01-03",
